@@ -1,0 +1,55 @@
+1
+00:00:00,630 --> 00:00:03,450
+Every city starts with a line.
+
+2
+00:00:04,180 --> 00:00:06,874
+What if you could step inside it?
+
+3
+00:00:08,330 --> 00:00:13,749
+With CityForm, turn real map data into a living, editable city.
+
+4
+00:00:16,180 --> 00:00:19,950
+Imagine an island. Or a town in the mountains.
+
+5
+00:00:20,380 --> 00:00:23,501
+Even a color sketch can shape your world.
+
+6
+00:00:24,480 --> 00:00:29,278
+Pick a place. Frame your district. Watch the streets take shape.
+
+7
+00:00:32,130 --> 00:00:37,058
+Bend a road, lift it over water, and fine-tune every turn.
+
+8
+00:00:40,230 --> 00:00:44,100
+Choose from two hundred assets and a hundred materials.
+
+9
+00:00:44,530 --> 00:00:49,850
+Bring in your own models. Refine the glass, the facade, even the rooftop.
+
+10
+00:00:50,430 --> 00:00:54,645
+Connect your own AI assistant to explore your design.
+
+11
+00:00:56,280 --> 00:01:00,941
+Share a remix card, and someone else can build on your idea.
+
+12
+00:01:02,930 --> 00:01:08,912
+Hand off the project, preview it in Godot, or export to Blender and Unreal.
+
+13
+00:01:10,330 --> 00:01:13,700
+One starting point. A thousand possibilities.
+
+14
+00:01:14,430 --> 00:01:19,300
+Join the free CityForm beta on Windows. Build your first city today.

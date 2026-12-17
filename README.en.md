@@ -1,43 +1,101 @@
-# CityForm · Windows Creator Beta
+# CityForm · Build a city you can edit, one street at a time
 
-[中文](README.md)　|　[Windows x64 download](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Windows-x64.exe)　|　[English manual](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Guide-EN.html)　|　[Checksums](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/SHA256SUMS.txt)
+[简体中文](README.md) · **[Get CityForm for Windows in English](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Windows-x64-EN.exe)** · [中文桌面版](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Windows-x64.exe) · [English manual](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Guide-EN.html) · [Release notes](https://github.com/chenwangyao1990/cityform/releases/tag/v1.0.0-rc.8) · [Checksums](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/SHA256SUMS-RC8.txt)
 
-Build a 3D neighborhood from a seed, a zoning image or map data. Edit individual buildings, reshape roads and bridges, paint terrain and export images, remix cards or a GLB. The desktop interface is in Chinese. The offline English manual pairs the original labels with English instructions across 22 chapters, 67 topics and 39 screenshots.
+**Free Windows x64 beta.** Sketch an island, start from a real neighborhood, or generate a mountain town from a seed. Move a bend in the road, drop in a custom landmark and change just the glass. When a teammate sends new building heights, match them to the existing buildings by ID.
 
-![Editing an island district in the Windows desktop app](guide/editor.jpg)
+[![Download the 80-second film. A map becomes an editable 3D district.](guide/cityform.webp)](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-RC8-Film-2K.mp4)
 
-## Start with a small island
+**[Download the 80-second film · 2K MP4 · 194 MB](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-RC8-Film-2K.mp4)** · English narration with English and Chinese captions
 
-1. Use Windows x64, the WebView2 runtime, a WebGL 2 capable GPU and a writable local drive other than C for the cache. Back up important work as a portable `.citypack` and test the backup before updating.
-2. **This beta is unsigned.** Download the EXE from the [RC8 release](https://github.com/chenwangyao1990/cityform/releases/tag/v1.0.0-rc.8). The automatic Source code archives contain documentation and illustrations only. Check the EXE with [PowerShell Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash) in the download folder.
-3. Compare the result with the hash below and in SHA256SUMS.txt. A matching hash checks file contents only. It cannot authenticate the publisher. Stop if the result differs, the source is unclear or your device policy blocks execution. Keep security protections enabled.
-4. Open the EXE. Read and accept the beta terms, then choose 免费开始创作 (Start creating). Guests on the same device share a workspace. Basic editing works without registration, sharing a project or connecting an AI provider.
-5. Open 生成场景 (Generate scene), try an island seed and review the plan. Double-click an object in the list to focus. Drag a tree from 资产库 (Assets) into the scene. Use 交付导出 (Export) to save an image, then 导出目录 (Export folder) to inspect it.
+`00:16` Generation and sketching　 `00:32` Roads and bridges　 `00:40` Models and materials　 `00:56` Remix and handoff
 
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\CityForm-1.0.0-rc.8-Windows-x64.exe
+## Make the island from the film your first project
+
+No registration, social post or AI key is required. Open **Remix**, paste the code below, choose **Preview remix**, then **Remix as new project**. You can also [save the original PNG card](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888-en.png) and choose **Open file or card**. Keep the original file. Messaging apps may discard the embedded settings.
+
+```text
+CF6-9600-003F-0S06-838H-6MN3-9J8R-Z9AA-85MJ
 ```
 
-**EXE SHA-256**　`8ac4acfbbf3fb7d0f63faad94c00afff9b02d54130ba1427169265a2128469b6`
+| Island 888 | Your first edit |
+| --- | --- |
+| [<img src="guide/island-888-en.png" alt="The 800 by 800 meter island remix card" width="225">](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888-en.png) | **27 buildings, 13 roads and 331 trees.** Double-click a building in the object list. Enter Solo and show the surrounding buildings as translucent guides. Change the walls to brick, line a street with lamps and brush trees along the shore.<br><br>Send the code to a friend and compare two designs from the same layout. To pass on your edits and assets, export a portable `.citypack` project. |
 
-## Make it your own
+## Three ways to start
 
-- **Assets and favorites** — Filter 200 presets by category, size and source. Star frequently used assets and open 我的收藏 (Favorites) to retrieve them. Drag to place, or click Add and pick a position.
-- **Custom models** — Use 导入模型 (Import models) to import self-contained GLBs. Embed the textures and name each material separately. Check units and orientation, then use 新版本 (New version) to update an asset.
-- **Materials** — Assign finishes by named material slot. Pick from 100 general styles to change glass, walls or other parts independently.
-- **Scene editing** — Ctrl-click to multi-select. Ctrl + G groups and Ctrl + Shift + G ungroups. In Solo, show translucent neighbors to align objects. Edit road nodes and elevation profiles, then add landscaping.
-- **Sharing** — A remix card recreates the supported starting layout. Save a portable project to retain manual edits. Preview with Godot 4 or import an exported GLB manually in Blender or Unreal Engine.
+- **An idea.** Open **Generate → Procedural**. Try a city, island or mountain landscape. Adjust the seed, water coverage, block spacing, road curvature, floors and tree density. Review the plan before creating the scene. Procedural generation works offline.
+- **A site sketch.** Draw or import a [color map](guide/raster.jpg). Mark buildings in red, roads in black, water in blue and trees in green. Use a grayscale heightmap for terrain.
+- **A real neighborhood.** Select a region with OpenStreetMap data, or bring in supported regional PBF or GeoJSON data. Work with individual buildings, roads and water bodies as you explore a new design.
 
-![Named material slots in an imported model](guide/slots.jpg)
+![Procedural generation settings and plan preview in the English desktop app](guide/generate-en.jpg)
 
-## RC8 changes
+## Build a street in your own style
 
-Shorelines are joined across map tiles, and lake and reservoir relations keep interior islands. Fetch data again and generate a separate scene to apply the fix. If a source has gaps, change the bounds or try a more complete region file. Godot synchronization retains a selectable surface when an intersection or ground layer completely covers the original shape. Sync again to refresh an old preview.
+| [200 asset presets](guide/assets-en.jpg) | [100 reusable materials](guide/materials-en.jpg) |
+| --- | --- |
+| ![Searchable library in the English desktop app](guide/assets-en.jpg) | ![Material slots and texture settings in English](guide/materials-en.jpg) |
+| Filter by category, size and source. Star frequent choices in Favorites. Drag a model into the scene or click **Add to scene** and pick a spot. Preview affected objects before a batch replacement. | Choose **Walls**, **Roof**, **Window glass** or another available slot. Browse thumbnails, change tile size and direction, then tune tint, roughness, metallic and opacity. Copy a finish to another object. |
 
-## Optional assistant access and feedback
+**Bring your own GLB.** Open **Assets → Import models**. Embed textures, name each material slot and check units and orientation before placement. Separate glass, timber and stone slots let you restyle the windows without touching the base. Add a new version when your source model changes. [See the custom pavilion and its individual slots](guide/slots.jpg).
 
-Contact the author privately through 创作者社区 (Creator community) and share a work you have permission to show. To activate a time-limited trial, sign in to your local administrator workspace, open 模型配置 (Model settings) → 本机只读 API (Local read-only API) and choose 登录并激活 (Sign in and activate). The [API guide](ASSISTANT-API.md#english) explains the custom model gateway, local read-only access, token revocation and possible provider charges.
+## Iterate without rebuilding the neighborhood
 
-Statistics are off by default. Feedback can be saved as text or submitted after checking the destination and giving consent. A loopback address only reaches a service on your machine. To reach the author, share a redacted description via [WeCom](https://work.weixin.qq.com/u/vc500507c4f976b57e?src=wx&bb=3fa6ac5306) or open a [public issue](https://github.com/chenwangyao1990/cityform/issues). Never share passwords, API keys, tokens, private coordinates or client files.
+- **Objects.** Duplicate, lock or hide individual objects. Ctrl-click to select several. Ctrl + G groups them and Ctrl + Shift + G ungroups them. Snap to read-only surroundings in Solo.
+- **Roads and bridges.** Double-click to insert a node. [Edit curves in plan and elevation](guide/nodes.jpg), then set lane markings, junction setbacks, crosswalks, deck lift, pier style and spacing. Review bends and grades in 3D.
+- **Architecture and landscape.** Change floors and facade spacing. Position, duplicate and rotate rooftop equipment. Sculpt terrain, paint surfaces, brush trees, place lights and fences along splines, or tune water color, ripples and shoreline foam.
+- **Presentation.** Orbit a selected object or export a view as PNG, JPEG or WebP. Choose the angle and dimensions, then use the output path to open the folder.
 
-Free creator beta. No unauthorized resale, paid redistribution or impersonation of an official release. Third-party services may charge for requests. Check asset permissions, provider terms and outputs before use. Each party retains its legal responsibilities. See [data and beta terms in Chinese](PRIVACY.txt), [third-party notices](THIRD-PARTY.txt) and [OpenStreetMap attribution](https://www.openstreetmap.org/copyright).
+![An editable island in CityForm for Windows with the English interface](guide/editor-en.jpg)
+
+## Bring in data and hand off the right files
+
+**A spreadsheet arrives after you finish the streets.** Open **Data** and try the sample height update on a synthetic scene. Match the source IDs, check units and [review each change](guide/csv.jpg) before applying the CSV. You can also register DXF drawings, append GeoJSON features and attach images or notes to individual objects.
+
+| Your teammate wants to… | Share or use |
+| --- | --- |
+| Explore a different design | A remix code or original PNG card for a supported procedural scene. It shares the seed and starting settings. Manual edits, imported images and real-world maps stay out of the card. |
+| Continue editing elsewhere | A portable `.citypack` project with its assets. Check the backup, contents and redistribution rights before sharing. |
+| Preview or refine the model | Sync a preview to Godot 4. For Blender or Unreal Engine, export a GLB and import it manually. Confirm scale and surface assignments in the destination tool. |
+| Review multiple projects | Open **Pro** to check references and objects, compare versions and export reports, CSV lists or a batch ZIP. |
+
+RC8 supports file exchange, data updates and previews. Live multi-user editing is unavailable.
+
+## Download and start safely
+
+| Windows x64 · RC8 | Reference |
+| --- | --- |
+| [English desktop](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Windows-x64-EN.exe) | [English instructions](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Guide-EN.html) |
+| [简体中文桌面版](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Windows-x64.exe) | [中文图文手册](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-1.0.0-rc.8-Guide-zh-CN.html) |
+
+The downloadable offline manuals cover 22 chapters and 67 topics with 39 screenshots. They use Chinese interface captures with bilingual instructions. This page shows the English build.
+
+1. Use Windows x64 with WebView2, a WebGL 2 capable GPU and a writable local drive other than C. Back up important work as a portable project and test the copy first. Both editions share a local workspace. Close one before opening the other.
+2. **Both EXEs are unsigned.** In your download folder, use PowerShell to compare the file with the matching entry in the [full SHA-256 list](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/SHA256SUMS-RC8.txt). A checksum verifies contents only. It cannot establish publisher identity. Stop if the file differs, the source is unclear or your security policy blocks it. Keep protections enabled.
+3. Open the EXE, review the Free Beta Terms and choose **Start creating for free**. Guests on the same device share a workspace. GitHub’s automatic source archives contain documentation and illustrations only.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\CityForm-1.0.0-rc.8-Windows-x64-EN.exe
+```
+
+<details>
+<summary>RC8 fixes and limits</summary>
+
+- Coastlines are joined across tiles. Lake and reservoir processing preserves interior islands. Back up existing projects and fetch data into a separate scene to use the new logic. Change the region or source if coverage is incomplete.
+- Godot sync handles features covered by intersections or other ground surfaces. Sync again to refresh an older preview.
+- Map availability and connection speed vary. Some elevations and road dimensions are estimates. Check source data before relying on it.
+- Free beta for evaluation, learning and creative work. No unauthorized resale, paid redistribution or impersonation of an official release. Check data rights and attribution. See [data and beta terms in Chinese](PRIVACY.txt) and [third-party notices](THIRD-PARTY.txt).
+
+</details>
+
+## Show us your version
+
+[Join the WeCom group](https://c.weixin.com/g/LH1xXUY4SWeLpVnZ) · [Contact the author](https://work.weixin.qq.com/u/vc500507c4f976b57e?src=wx&bb=3fa6ac5306) · [Send feedback on GitHub](https://github.com/chenwangyao1990/cityform/issues)
+
+Turn Island 888 into a working harbor or a coastal retreat. Share a before-and-after from the same angle, or tell us where you got stuck.
+
+**Optional assistant access.** Ask about building counts and heights using scene data. A custom model gateway and the local read-only API require a separate trial. Privately share work you have permission to show and activate the credentials from the author in your local administrator workspace. [Read the API guide](ASSISTANT-API.md#english). Provider charges may apply.
+
+Analytics are off by default. Save feedback as text or check the destination and opt in to submit. A loopback address only reaches your own machine. Keep passwords, tokens, private coordinates and client work out of public posts.
+
+<sub>The film combines application captures with 3D sequences made from sample data. Lighting, background scenery and traffic were added for the film. English narration synthesized locally with Kokoro. Original score and sound design. Shenzhen data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · Mapzen Terrain Tiles · USGS. [English subtitles](guide/CityForm.en.srt) · [Chinese subtitles](guide/CityForm.zh-CN.srt)</sub>
