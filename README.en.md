@@ -6,21 +6,35 @@
 
 [![Download the 80-second film. A map becomes an editable 3D district.](guide/cityform.webp)](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-RC8-Film-2K.mp4)
 
-**[Download the 80-second film · 2K MP4 · 194 MB](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-RC8-Film-2K.mp4)** · English narration with English and Chinese captions
+**[Download the 80-second film · 2K MP4](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-RC8-Film-2K.mp4)** · English narration with English and Chinese captions
 
-`00:16` Generation and sketching　 `00:32` Roads and bridges　 `00:40` Models and materials　 `00:56` Remix and handoff
+- `00:16` Fly over **Island 4133**, then watch a color sketch turn into a neighborhood.
+- `00:32` Shape a bend, raise the bridge deck and follow a car from the asset library across the bridge for a closer look at the piers and lane markings.
+- `00:40` Scroll through the model and material libraries and zoom in on the details. See GLB import, individual material slots and rooftop editing side by side.
+- `00:56` Recreate the island from a remix card. A split screen shows how a team updates heights by CSV, packages the project and previews it in Godot.
 
-## Make the island from the film your first project
+## Recreate the island from the film or start small
 
-No registration, social post or AI key is required. Open **Remix**, paste the code below, choose **Preview remix**, then **Remix as new project**. You can also [save the original PNG card](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888-en.png) and choose **Open file or card**. Keep the original file. Messaging apps may discard the embedded settings.
+**No registration, social post or AI key is required.** Open **Remix**, paste either code below and choose **Preview remix**. You can also click a card, save the original PNG and choose **Open file or card**. Check the layout, then choose **Remix as new project**. Keep the original PNG. Messaging apps may strip the embedded settings.
+
+| Island 4133 · Featured in the film | Island 888 · Lightweight starter |
+| --- | --- |
+| [<img src="guide/island-4133-en.png" alt="Island 4133 remix card. Click for the original PNG." width="225">](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-4133-en.png) | [<img src="guide/island-888-en.png" alt="Island 888 remix card. Click for the original PNG." width="225">](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888-en.png) |
+| **1,790 × 1,300 m** · 212 buildings, 18 roads and 557 trees. Reshape a bend along the bay, then replace a corner building with a landmark. | **800 × 800 m** · 27 buildings, 13 roads and 331 trees. Double-click a building in the object list, enter Solo and show the surroundings as translucent guides. Try brick on the walls. |
+
+**Island 4133** · [Save the original PNG](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-4133-en.png)
+
+```text
+CF6-9800-00G4-NQYA-544W-4RPK-ZQB7-HCK4-33EH
+```
+
+**Island 888** · [Save the original PNG](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888-en.png)
 
 ```text
 CF6-9600-003F-0S06-838H-6MN3-9J8R-Z9AA-85MJ
 ```
 
-| Island 888 | Your first edit |
-| --- | --- |
-| [<img src="guide/island-888-en.png" alt="The 800 by 800 meter island remix card" width="225">](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888-en.png) | **27 buildings, 13 roads and 331 trees.** Double-click a building in the object list. Enter Solo and show the surrounding buildings as translucent guides. Change the walls to brick, line a street with lamps and brush trees along the shore.<br><br>Send the code to a friend and compare two designs from the same layout. To pass on your edits and assets, export a portable `.citypack` project. |
+Send a friend the same card and compare your designs. Cards and codes recreate the starting layout only. To pass on your edits and assets, export a portable `.citypack` project.
 
 ## Three ways to start
 
@@ -92,10 +106,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\CityForm-1.0.0-rc.8-Windows-x64-EN
 
 [Join the WeCom group](https://c.weixin.com/g/LH1xXUY4SWeLpVnZ) · [Contact the author](https://work.weixin.qq.com/u/vc500507c4f976b57e?src=wx&bb=3fa6ac5306) · [Send feedback on GitHub](https://github.com/chenwangyao1990/cityform/issues)
 
-Turn Island 888 into a working harbor or a coastal retreat. Share a before-and-after from the same angle, or tell us where you got stuck.
+Design a waterfront boulevard on Island 4133 or turn Island 888 into a coastal retreat. Share a before-and-after from the same angle, or tell us where you got stuck.
 
 **Optional assistant access.** Ask about building counts and heights using scene data. A custom model gateway and the local read-only API require a separate trial. Privately share work you have permission to show and activate the credentials from the author in your local administrator workspace. [Read the API guide](ASSISTANT-API.md#english). Provider charges may apply.
 
 Analytics are off by default. Save feedback as text or check the destination and opt in to submit. A loopback address only reaches your own machine. Keep passwords, tokens, private coordinates and client work out of public posts.
 
-<sub>The film combines application captures with 3D sequences made from sample data. Lighting, background scenery and traffic were added for the film. English narration synthesized locally with Kokoro. Original score and sound design. Shenzhen data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · Mapzen Terrain Tiles · USGS. [English subtitles](guide/CityForm.en.srt) · [Chinese subtitles](guide/CityForm.zh-CN.srt)</sub>
+<sub>The film combines desktop captures with 3D sequences created from sample data. Lighting, background scenery, traffic and camera moves were produced for the film. These shots do not measure real-time desktop performance. English narration synthesized locally with Kokoro. Original score and sound design. Shenzhen data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · Mapzen Terrain Tiles · USGS. [English subtitles](guide/CityForm.en.srt) · [Chinese subtitles](guide/CityForm.zh-CN.srt)</sub>

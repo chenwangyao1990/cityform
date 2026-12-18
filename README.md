@@ -6,21 +6,35 @@
 
 [![点击下载 80 秒双语宣传片。地图切换为可编辑的三维城市](guide/cityform.webp)](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-RC8-Film-2K.mp4)
 
-**[下载 80 秒宣传片 · 2K MP4](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-RC8-Film-2K.mp4)**　中英字幕 · 英语男声 · 约 194 MB
+**[下载 80 秒宣传片 · 2K MP4](https://github.com/chenwangyao1990/cityform/releases/download/v1.0.0-rc.8/CityForm-RC8-Film-2K.mp4)**　中英字幕 · 英语男声
 
-`00:16` 岛屿与草图生成　 `00:32` 路桥编辑　 `00:40` 资产和材质　 `00:56` 复刻与协作
+- `00:16` 飞越 **4133 号海岛**，再看一张彩色草图如何变成街区。
+- `00:32` 调整弯道和桥面高度，跟着资产库里的车驶过大桥，看桥墩和路面标线。
+- `00:40` 滚动浏览模型库和材质库，放大看细节。分屏对照 GLB 导入、按材质槽换色和屋顶设备摆放。
+- `00:56` 从图卡复刻海岛，再并排看团队如何用 CSV 更新楼高、打包交接工程、同步到 Godot 预览。
 
-## 先试一座现成的岛
+## 复刻片中的海岛，或先试一座小岛
 
-**无需注册、入群或模型密钥。** 把下面这串复刻码复制到「作品复刻」，点「预览复刻 → 复刻为新项目」。也可以[下载原始 PNG 图卡](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888.png)，用「载入文件或图卡」打开。请保留原文件，聊天软件压缩过的图片可能读不到参数。
+**无需注册、入群或模型密钥。** 打开「作品复刻」，粘贴下方任一复刻码，点「预览复刻」。也可以点击图卡保存原始 PNG，选「载入文件或图卡」。核对平面预览后，点「复刻为新项目」。请保留 PNG 原文件，聊天软件压缩图片时可能移除参数。
+
+| 片中海岛 · 4133 | 轻量体验 · 888 |
+| --- | --- |
+| [<img src="guide/island-4133.png" alt="4133 号海岛复刻图卡，点击打开原始 PNG" width="225">](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-4133.png) | [<img src="guide/island-888.png" alt="888 号海岛复刻图卡，点击打开原始 PNG" width="225">](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888.png) |
+| **1,790 × 1,300 米** · 212 栋建筑、18 条道路、557 棵树。试着沿海湾选一段路，拉动曲线，再给街角换一栋地标建筑。 | **800 × 800 米** · 27 栋建筑、13 条道路、331 棵树。双击对象列表中的建筑，进入 Solo，显示半透明周边，试着把外墙换成砖材。 |
+
+**4133 号海岛** · [保存原始 PNG](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-4133.png)
+
+```text
+CF6-9800-00G4-NQYA-544W-4RPK-ZQB7-HCK4-33EH
+```
+
+**888 号小岛** · [保存原始 PNG](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888.png)
 
 ```text
 CF6-9600-003F-0S06-838H-6MN3-9J8R-Z9AA-85MJ
 ```
 
-| 宣传片里的 888 号海岛 | 你可以怎么改 |
-| --- | --- |
-| [<img src="guide/island-888.png" alt="800 米见方的海岛布局图卡" width="225">](https://raw.githubusercontent.com/chenwangyao1990/cityform/main/guide/island-888.png) | **27 栋建筑、13 条道路、331 棵树。** 双击对象列表里的一栋楼聚焦，进入 Solo，打开半透明周边。把外墙换成砖材，给相邻街口加一排灯，再沿海岸种树。<br><br>想和朋友比方案？共享这串码，各做一版。想交给同事接着改？导出 `.citypack`，把后续编辑和用到的资产一起交过去。 |
+想和朋友比方案？共享同一张图卡，各做一版。图卡和复刻码只还原初始布局。要让同事接着改，导出 `.citypack`，把手工编辑和用到的资产一起交过去。
 
 ## 从空白到街区，有三种起点
 
@@ -100,10 +114,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\CityForm-1.0.0-rc.8-Windows-x64.ex
 
 [加入企微交流群](https://c.weixin.com/g/LH1xXUY4SWeLpVnZ) · [联系作者申请新功能试用](https://work.weixin.qq.com/u/vc500507c4f976b57e?src=wx&bb=3fa6ac5306) · [提交公开反馈](https://github.com/chenwangyao1990/cityform/issues)
 
-试试把 888 号海岛做成度假区或港口，分享一张同角度的前后对比图。也可以只告诉我们，你在哪一步停了下来。
+试试给 4133 号海岛设计一条滨海大道，或把 888 号小岛做成度假区，分享一张同角度的前后对比图。也可以只告诉我们，你在哪一步停了下来。
 
 **智能 API 可选。** 场景助手能按对象数据查询楼栋数量和高度。自定义模型网关、本机只读 API 需要另行申请试用。私下向作者分享一份有权展示的作品，获得试用凭证后在本机管理员工作区激活。[接入示例及权限](ASSISTANT-API.md) · 第三方模型可能收费。
 
 使用统计默认关闭。反馈可复制或保存 TXT，确认接收地址后再提交。回环地址只连接本机。请勿公开密钥、客户工程、个人信息或敏感坐标。
 
-<sub>影片包含实机界面和基于示例数据制作的三维镜头，演示光照、远景和车辆运动经过制作。英语旁白由 Kokoro 在本地合成，配乐与音效为本片原创。深圳示例使用 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · Mapzen Terrain Tiles · USGS。 [中文字幕](guide/CityForm.zh-CN.srt) · [English subtitles](guide/CityForm.en.srt)</sub>
+<sub>影片包含实机界面和基于示例数据制作的三维镜头。光照、远景、车辆运动与摄影机运镜为影片单独制作，画面不代表桌面版实时渲染性能。英语旁白由 Kokoro 在本地合成，配乐与音效为本片原创。深圳示例使用 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · Mapzen Terrain Tiles · USGS。 [中文字幕](guide/CityForm.zh-CN.srt) · [English subtitles](guide/CityForm.en.srt)</sub>
